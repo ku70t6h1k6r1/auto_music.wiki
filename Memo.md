@@ -13,5 +13,6 @@
 * 典型フォーマット用意しておく
 * 類似度で採択するものを決める。**アクセントの拾い方**。アノテーションもする
 
-
+## Ref.
+http://hope-is-dream.hatenablog.com/entry/2016/11/21/Python%E3%81%A7%E9%9F%B3%E6%A5%BD%E5%86%8D%E7%94%9F_%7C_wave%2C_PyAudio
 
