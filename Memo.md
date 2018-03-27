@@ -20,3 +20,6 @@ http://hope-is-dream.hatenablog.com/entry/2016/11/21/Python%E3%81%A7%E9%9F%B3%E6
 
 ### Magenta(訓練データあり)
 * https://github.com/arXivTimes/arXivTimes/issues/266
+
+### VSTiの重要なとこ書いてある
+* https://qiita.com/funatsufumiya/items/c2a009a300ecdc88247a
