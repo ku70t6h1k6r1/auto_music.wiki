@@ -26,3 +26,6 @@ http://hope-is-dream.hatenablog.com/entry/2016/11/21/Python%E3%81%A7%E9%9F%B3%E6
 
 ### VSTホスト作るのに役立ちそう
 * http://gyabo.sakura.ne.jp/tips/vst0.html
+
+### visual studioについて
+* http://nonbiri-tereka.hatenablog.com/entry/2017/02/13/081605
