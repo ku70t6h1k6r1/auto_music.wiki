@@ -32,3 +32,6 @@ http://hope-is-dream.hatenablog.com/entry/2016/11/21/Python%E3%81%A7%E9%9F%B3%E6
 
 ### Decoderについて
 * http://aidiary.hatenablog.com/entry/20180225/1519520981
+
+### midiのポートとか
+* https://spotlightkid.github.io/python-rtmidi/classes.html
