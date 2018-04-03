@@ -35,3 +35,6 @@ http://hope-is-dream.hatenablog.com/entry/2016/11/21/Python%E3%81%A7%E9%9F%B3%E6
 
 ### midiのポートとか
 * https://spotlightkid.github.io/python-rtmidi/classes.html
+
+### tempo情報抽出
+* http://hp.vector.co.jp/authors/VA046927/tempo/tempo.html
