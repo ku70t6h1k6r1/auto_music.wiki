@@ -46,5 +46,5 @@ https://qiita.com/Dsuke-K/items/2ad4945a81644db1e9ff
 peak検出  
 https://qiita.com/wrist/items/5759f894303e4364ebfd#%E3%83%94%E3%83%BC%E3%82%AF%E3%82%92%E6%A4%9C%E5%87%BA%E3%81%97%E3%81%9F%E3%81%84
 
-callback使い方
-https://stackoverflow.com/questions/22101023/how-to-handle-in-data-in-pyaudio-callback-mode
+callback使い方  
+https://stackoverflow.com/questions/22101023/how-to-handle-in-data-in-pyaudio-callback-mode  
