@@ -48,3 +48,7 @@ https://qiita.com/wrist/items/5759f894303e4364ebfd#%E3%83%94%E3%83%BC%E3%82%AF%E
 
 callback使い方  
 https://stackoverflow.com/questions/22101023/how-to-handle-in-data-in-pyaudio-callback-mode  
+
+### アナログシンセ自作
+LFO作り方  
+http://ism1000ch.hatenablog.com/entry/2014/06/17/205452  
